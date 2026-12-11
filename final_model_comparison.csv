@@ -1,0 +1,4 @@
+Model,Threshold,Accuracy,Precision,Recall,F1_Score,ROC_AUC,PR_AUC
+Logistic Regression,0.7456,0.9181,0.2224,0.256,0.238,0.7394,0.182
+Random Forest,0.5283,0.9038,0.1886,0.28,0.2254,0.7209,0.1716
+Extra Trees,0.5902,0.9222,0.2155,0.211,0.2132,0.7054,0.1589
